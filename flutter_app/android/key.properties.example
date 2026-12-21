@@ -1,0 +1,7 @@
+# Copy this file to android/key.properties (never commit key.properties!)
+# Generate a keystore with:
+#   keytool -genkey -v -keystore android/saarthi-release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias saarthi
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=saarthi
+storeFile=saarthi-release.jks
